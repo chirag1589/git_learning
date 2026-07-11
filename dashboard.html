@@ -61,13 +61,36 @@
             color: #fff;
             box-shadow: 0 5px 15px rgba(56, 239, 125, 0.4);
         }
+        .actions {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            margin-top: 20px;
+        }
+        .players-btn {
+            padding: 10px 25px;
+            background: #11998e;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 10px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        .players-btn:hover {
+            background: #fff;
+            color: #11998e;
+            box-shadow: 0 5px 15px rgba(255, 255, 255, 0.4);
+        }
     </style>
 </head>
 <body>
     <div class="dashboard-container">
         <h1>Welcome to Dashboard 🎉</h1>
         <p>You have successfully logged in!</p>
-        <a href="index.html" class="logout-btn">Logout</a>
+        <div class="actions">
+            <a href="players.html" class="players-btn">View Players</a>
+            <a href="index.html" class="logout-btn">Logout</a>
+        </div>
     </div>
 </body>
 </html>

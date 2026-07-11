@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Player List</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Outfit', sans-serif;
+        }
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(-45deg, #11998e, #38ef7d);
+            background-size: 400% 400%;
+            animation: gradientBG 15s ease infinite;
+        }
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        .players-container {
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            padding: 40px;
+            border-radius: 20px;
+            width: 400px;
+            color: #fff;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+            text-align: center;
+        }
+        .players-container h2 {
+            font-size: 30px;
+            margin-bottom: 25px;
+        }
+        .player-list {
+            list-style: none;
+            text-align: left;
+            margin-bottom: 30px;
+        }
+        .player-list li {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 12px 20px;
+            margin-bottom: 10px;
+            border-radius: 10px;
+            font-size: 18px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: all 0.3s ease;
+        }
+        .player-list li:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: translateX(10px);
+        }
+        .back-btn {
+            display: inline-block;
+            padding: 10px 25px;
+            background: #fff;
+            color: #11998e;
+            text-decoration: none;
+            border-radius: 10px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        .back-btn:hover {
+            background: #38ef7d;
+            color: #fff;
+            box-shadow: 0 5px 15px rgba(56, 239, 125, 0.4);
+        }
+    </style>
+</head>
+<body>
+    <div class="players-container">
+        <h2>🏏 Indian Cricket Team</h2>
+        <ul class="player-list">
+            <li>1. Rohit Sharma (C)</li>
+            <li>2. Virat Kohli</li>
+            <li>3. MS Dhoni</li>
+            <li>4. Jasprit Bumrah</li>
+            <li>5. Hardik Pandya</li>
+        </ul>
+        <a href="dashboard.html" class="back-btn">Back to Dashboard</a>
+    </div>
+</body>
+</html>
